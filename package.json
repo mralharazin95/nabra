@@ -1,11 +1,44 @@
 {
-  "name": "nabra",
+  "name": "@mralharazin95/nabra",
   "version": "0.1.0",
   "description": "A configurable writing-style editor. Rewrites stiff, boilerplate-heavy text into your own plain voice using rules you define.",
   "main": "src/index.js",
-  "bin": { "nabra": "bin/nabra.js" },
-  "scripts": { "test": "node --test" },
-  "keywords": ["writing", "style", "editor", "text", "voice", "arabic", "rewrite", "style-guide"],
+  "bin": {
+    "nabra": "bin/nabra.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "writing",
+    "style",
+    "editor",
+    "text",
+    "voice",
+    "arabic",
+    "rewrite",
+    "style-guide"
+  ],
   "author": "Mahmoud J. M. Alharazin",
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mralharazin95/nabra.git"
+  },
+  "homepage": "https://github.com/mralharazin95/nabra#readme",
+  "bugs": {
+    "url": "https://github.com/mralharazin95/nabra/issues"
+  },
+  "files": [
+    "bin",
+    "src",
+    "profiles",
+    "examples",
+    "README.md",
+    "README.ar.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  }
 }
