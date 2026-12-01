@@ -1,0 +1,9 @@
+{
+  "name": "example-fewer-punctuation",
+  "description": "Example profile: short sentences, few commas, no colons, no dashes. Copy it and change the numbers and phrases to match your own writing.",
+  "dashes": "period",
+  "maxColons": 0,
+  "commaDensity": 0.3,
+  "maxSentenceWords": 22,
+  "replacements": { "I would like to": "I want to", "kindly": "please" }
+}
