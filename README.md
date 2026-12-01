@@ -1,5 +1,7 @@
 # nabra
 
+[العربية](README.ar.md)
+
 Turns AI-sounding text into natural, human-sounding text in the author's own writing style. You define your voice once in a profile (sentence length, punctuation habits, favourite and banned phrases) and nabra rewrites any draft to match it.
 
 It does not call any AI service. It runs locally, has no dependencies, and every change it makes is a visible rule you can read and edit.
@@ -83,7 +85,13 @@ A profile is a JSON file. Any field you leave out falls back to the default.
 
 To build a profile from your own writing, run `--analyze` on a few of your texts, look at your average sentence length and how many commas and colons you use, then copy those numbers into a profile.
 
+## Examples
+
+Runnable examples are in [examples](examples): `node examples/basic.js`, `node examples/custom-profile.js`, `node examples/arabic.js`.
+
 ## Arabic
+
+Full Arabic documentation: [README.ar.md](README.ar.md).
 
 Arabic text is kept as is. Only punctuation rules (colons and commas before و) apply for now. Arabic phrase rules are welcome as contributions.
 
